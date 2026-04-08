@@ -380,5 +380,3 @@ If you are reviewing this:
 Focus less on the UI alone, and more on the **structure that makes the UI reliable**.
 
 That’s where the real work is.
-#   F E C  
- 
